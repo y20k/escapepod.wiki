@@ -15,7 +15,19 @@
 |http://feeds.feedburner.com/RoderickOnTheLine
 |x
 |x
-|Adding podcast works, but audio file does not get downloaded due to two 302 redirects.
+|Adding podcast works, but audio file does not get downloaded due to redirects.
+|-
+|Cool Tools Show
+|http://feedpress.me/cooltoolsshow
+|x
+|x
+|Adding podcast works, but audio file does not get downloaded due to redirects.
+|-
+|Spielevetaranen
+|http://www.spieleveteranen.de/archives/category/podcast/feed
+|x
+|x
+|App crashes, because current episode has no audio reference
 |-
 |
 |
@@ -30,4 +42,4 @@
 |
 |}
 
-Please note: Content Type and Status Code can be looked up in the network tab of the developer tools in your web browser.
+*lease note: Content Type and Status Code can be looked up in the network tab of the developer tools in your web browser.
