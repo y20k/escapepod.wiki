@@ -11,31 +11,13 @@
 |200
 |Adding podcast does not work - text/html is not supported yet
 |-
-|Roderick on the Line
-|http://feeds.feedburner.com/RoderickOnTheLine
-|x
-|x
-|Adding podcast works, but audio file does not get downloaded due to redirects.
-|-
-|Cool Tools Show
-|http://feedpress.me/cooltoolsshow
-|x
-|x
-|Adding podcast works, but audio file does not get downloaded due to redirects.
-|-
-|Spielevetaranen
-|http://www.spieleveteranen.de/archives/category/podcast/feed
-|x
-|x
-|App crashes, because current episode has no audio reference
-|-
-|
+|Another podcast
 |
 |
 |
 |
 |-
-|
+|Another podcast
 |
 |
 |
