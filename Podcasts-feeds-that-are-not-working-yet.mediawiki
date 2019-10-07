@@ -15,7 +15,7 @@
 |https://www.sermonaudio.com/rss_search.rss?speakeronly=true&keyword=Dr%2E+James+White
 |
 |
-|y20: The dates used in this RSS feed do not conform to specification. The time provided is missing seconds - eg. Tue, 1 Oct 2019 20:26 GMT when it should be Tue, 1 Oct 2019 20:26:00 GMT. The next version of the app will at least not crash anymore. Goal should be to parse the date anyway. In the meantime you may wrote the admin Sermon Audio that he should change his date formatting :-) 
+|y20k: The dates used in this RSS feed do not conform to specification. The time provided is missing seconds - eg. Tue, 1 Oct 2019 20:26 GMT when it should be Tue, 1 Oct 2019 20:26:00 GMT. The next version of the app will at least not crash anymore. Goal should be to parse the date anyway. In the meantime you may wrote the admin Sermon Audio that he should change his date formatting :-) 
 |-
 |Another podcast
 |
