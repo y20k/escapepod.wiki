@@ -11,11 +11,11 @@
 |200
 |Adding podcast does not work - text/html is not supported yet
 |-
-|Another podcast
+|James White on Sermon Audio (the Dividing Line podcast)
+|https://www.sermonaudio.com/rss_search.rss?speakeronly=true&keyword=Dr%2E+James+White
 |
 |
-|
-|
+|current app crashes, former version said unable to find mp3 feed
 |-
 |Another podcast
 |
