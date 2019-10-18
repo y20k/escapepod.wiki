@@ -17,7 +17,7 @@
 
 *Please note: Content Type and Status Code can be looked up in the network tab of the developer tools in your web browser.
 
-=== Rss Parsing For The Following Feeds Has Been Fixed ===
+=== RSS Parsing For The Following Feeds Has Been Fixed ===
 {|
 !Name of Podcast
 !Feed URL
