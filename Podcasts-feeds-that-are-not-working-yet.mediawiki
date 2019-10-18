@@ -1,27 +1,34 @@
 {|
 !Name of Podcast
 !Feed URL
-!Content Type
-!Status Code
+!Content Type / Status Code
 !Comment
 |-
 |Tagesschau in 100 Sekunden
 |http://www.tagesschau.de/export/podcast/hi/tagesschau-in-100-sekunden/
-|text/html; charset=utf-8
-|200
+|text/html; charset=utf-8 / 200
 |y20k:Adding podcast does not work - text/html is not supported yet
-|-
-|James White on Sermon Audio (the Dividing Line podcast)
-|https://www.sermonaudio.com/rss_search.rss?speakeronly=true&keyword=Dr%2E+James+White
-|
-|
-|y20k: The dates used in this RSS feed do not conform to specification. The time provided is missing seconds - eg. Tue, 1 Oct 2019 20:26 GMT when it should be Tue, 1 Oct 2019 20:26:00 GMT. The next version of the app will at least not crash anymore. Goal should be to parse the date anyway. In the meantime you may wrote the admin Sermon Audio that he should change his date formatting :-) 
 |-
 |Another podcast
 |
 |
 |
+|}
+
+*Please note: Content Type and Status Code can be looked up in the network tab of the developer tools in your web browser.
+
+=== Rss Parsing For The Following Feeds Has Been Fixed ===
+{|
+!Name of Podcast
+!Feed URL
+!since Version
+|-
+|James White on Sermon Audio (the Dividing Line podcast)
+|https://www.sermonaudio.com/rss_search.rss?speakeronly=true&keyword=Dr%2E+James+White
+|[https://github.com/y20k/escapepod/releases v0.7.7]
+|-
+|Another podcast
+|
 |
 |}
 
-*lease note: Content Type and Status Code can be looked up in the network tab of the developer tools in your web browser.
