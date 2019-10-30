@@ -1,8 +1,12 @@
-# Option 1: Delete All Downloaded Audio Files
+# Refresh a Podcast Cover
+1) Perform a long press on a podcast cover.
+The podcast cover will be re-downloaded. 
+
+# Delete All Downloaded Audio Files
 1) Perform a long press on the `Add Podcast` button. 
 You will be asked, if you want to delete all downloaded audio files at once.
 
-# Option 2: Delete Application Data
+# Delete Application Data And Restore From OPML
 1) Save the OPML export file
 `/Android/data/org.y20k.escapepods/files/collection/collection_opml.xml`
 2) Delete all application data
