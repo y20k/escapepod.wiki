@@ -9,6 +9,11 @@
 |text/html; charset=utf-8 / 200
 |y20k:Adding podcast does not work - text/html is not supported yet
 |-
+|Let's learn Japanese from small talk!
+|https://anchor.fm/s/88ddddc/podcast/rss
+|application/rss+xml; charset=utf-8 / 200
+|
+|-
 |Another podcast
 |
 |
