@@ -7,12 +7,12 @@
 |Tagesschau in 100 Sekunden
 |http://www.tagesschau.de/export/podcast/hi/tagesschau-in-100-sekunden/
 |text/html; charset=utf-8 / 200
-|y20k:Adding podcast does not work - text/html is not supported yet
+|y20k: Adding podcast does not work - text/html for RSS is not supported yet
 |-
 |Let's learn Japanese from small talk!
 |https://anchor.fm/s/88ddddc/podcast/rss
 |application/rss+xml; charset=utf-8 / 200
-|
+|y20k: Adding podcast does not work. Podcast audio files within feed are audio/x-m4a (currently only mp3 is supported)
 |-
 |Another podcast
 |
