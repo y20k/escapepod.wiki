@@ -14,6 +14,11 @@
 |application/rss+xml; charset=utf-8 / 200
 |y20k: Adding podcast does not work. Podcast audio files within feed are audio/x-m4a (currently only mp3 is supported)
 |-
+|Democracy Now! Video
+|https://www.democracynow.org/podcast-video.xml
+|The progress bar just "loads" indefinitely; no error code returned
+|Democracy Now! Also has an audio-only podcast that's also not working https://www.democracynow.org/podcast.xml)
+|-
 |Another podcast
 |
 |
